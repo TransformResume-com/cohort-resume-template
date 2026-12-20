@@ -1,2 +1,26 @@
-# cohort-resume-template
-A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in business analytics and data.
+# Cohort Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/cohort-resume-template?ref=github)
+
+![Cohort Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a290cf-737f-74ed-9d04-d034195737c4/1797747777475.webp)
+
+[Download the sample PDF](cohort-resume-template.pdf)
+
+## About this template
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in business analytics and data. A skills matrix of tool, level and project sits right under the header, followed by education, internships and live projects with a short data sets and scale line. Graphite-blue mono labels on near-black text, and the header closes up neatly when the photo is hidden.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick Cohort Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
