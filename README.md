@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in business analytics and data. A skills matrix of tool, level and project sits right under the header, followed by education, internships and live projects with a short data sets and scale line. Graphite-blue mono labels on near-black text, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in business analytics and data.
+
+## Keywords
+
+Cohort resume template, Cohort resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
